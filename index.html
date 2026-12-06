@@ -1,0 +1,3193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lirio Perfumaria | Institucional</title>
+
+    <!-- =========================
+         CSS — ESTILOS  
+  =========================== -->
+<link rel="stylesheet" href="todas-as-secoes.css">
+
+    <!-- =========================
+         CSS — ESTILOS DA PÁGINA
+    =========================== -->
+    <style>
+        .cabecalho {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 75px;
+            background: #07152F;
+            display: flex;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        /* BOTÃO SANDUÍCHE */
+        .botao-menu {
+            position: absolute;
+            left: 18px;
+            background: none;
+            border: none;
+            color: #D6B879;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        /* LOGO CENTRALIZADA */
+        .logo {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .logo img {
+            width: 79px;
+            height: auto;
+        }
+
+        /* ESPAÇO DO CABEÇALHO */
+        body {
+            padding-top: 107px;
+            margin: auto;
+            color: white;
+        }
+
+        /* CARROSSEL BANNERS */
+        .carrossel {
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .carrossel-track {
+            display: flex;
+            width: 100%;
+          transition: transform 0.5s
+          ease-in-out;
+        }
+
+        .banner {
+    flex: 0 0 100%;
+    min-width: 100%;
+    box-sizing: border-box;
+        }
+
+        .banner img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        /* SEÇÃO HISTÓRIA */
+        .historia-lirio {
+            width: 100%;
+            background: #263F68;
+            padding: 35px 18px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* FOTO DA FUNDADORA */
+        .foto-fundadora {
+            width: 100%;
+            max-width: 380px;
+            margin: 0 auto;
+        }
+
+        .foto-fundadora img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 120px;
+        }
+
+        /* LOGO DA HISTÓRIA */
+        .logo-historia {
+            margin: 20px auto;
+        }
+
+        .logo-historia img {
+            width: 145px;
+            height: auto;
+        }
+
+        /* CARD DA HISTÓRIA */
+        .card-historia {
+            max-width: 500px;
+            margin: 20px auto 0;
+            padding: 28px 22px;
+            background: #101D3A;
+            color: #fff;
+            border: 1px solid #94753F;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .card-historia h2 {
+            color: #D9B76A;
+            font-size: 23px;
+            margin: 0 0 15px;
+        }
+
+        .linha-decorativa {
+            width: 55px;
+            height: 2px;
+            background: #D9B76A;
+            margin: 0 auto 20px;
+        }
+
+        .card-historia p {
+            color: #ddd;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+
+        /* SEÇÃO POR QUE COMPRAR */
+        .porque-lirio {
+            width: 100%;
+            background: #B9C3D3;
+            padding: 40px 18px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .porque-lirio h2 {
+            color: black;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .porque-subtitulo {
+            color: black;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .card-beneficios {
+            width: 100%;
+            max-width: 550px;
+            margin: auto;
+            background: #263F68;
+            border: 1px solid #B9C3D3;
+            border-radius: 12px;
+            padding: 20px 14px;
+            box-sizing: border-box;
+        }
+
+        .grade-beneficios {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .beneficio-item {
+            background: #101D3A;
+            border: 1px solid #383838;
+            border-radius: 9px;
+            padding: 18px 10px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .beneficio-icone {
+            color: #B9C3D3;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .beneficio-item h3 {
+            color: white;
+            font-size: 13px;
+            margin: 0 0 8px;
+        }
+
+        .beneficio-item p {
+            color: #ccc;
+            font-size: 11px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* TRANSPORTADORAS */
+        .parceiros-envio {
+            margin-top: 25px;
+            padding-top: 22px;
+            border-top: 1px solid #101D3A;
+        }
+
+        .parceiros-envio h3 {
+            color: white;
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .parceiros-envio > p {
+            color: white;
+            font-size: 12px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .grade-transportadoras {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .transportadora {
+            min-height: 40px;
+            background: orange;
+            border: 1px solid #383838;
+            border-radius: 8px;
+            padding: 15px 5px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+        }
+
+        .transportadora img {
+            max-width: 120px;
+            width: 100%;
+            height: 70px;
+            object-fit: contain;
+        }
+
+        .transportadora span {
+            color: #fff;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        /* CELULARES PEQUENOS */
+        @media (max-width: 350px) {
+            .grade-beneficios {
+                grid-template-columns: 1fr;
+            }
+
+            .grade-transportadoras {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* FUNDO ESCURO DO MENU */
+        .fundo-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1998;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s;
+        }
+
+        /* MENU LATERAL */
+        .menu-lateral {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            max-width: 85%;
+            height: 100vh;
+            height: 100dvh;
+            background: #101D3A;
+            z-index: 1999;
+            padding: 65px 20px 25px;
+            box-sizing: border-box;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            overflow-y: auto;
+        }
+
+        .menu-lateral.ativo {
+            transform: translateX(0);
+        }
+
+        .fundo-menu.ativo {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .menu-lateral h2 {
+            color: #D6B879;
+            text-align: center;
+            font-size: 20px;
+            margin: 0;
+        }
+
+        .subtitulo-menu {
+            color: #B9C3D3;
+            text-align: center;
+            font-size: 13px;
+            margin: 0 0 15px;
+        }
+
+        /* BOTÕES DO MENU */
+        .menu-lateral a {
+            display: block;
+            padding: 15px 10px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .menu-lateral a:nth-of-type(1) {
+            background: #25D366;
+            color: white;
+            border: 1px solid #D6B879;
+        }
+
+        .menu-lateral a:nth-of-type(2) {
+            background: #25D366;
+            color: #FFFFFF;
+            border: 1px solid #D6B879;
+        }
+
+      .menu-lateral a:nth-of-type(3) {
+            color: white;
+            background: linear-gradient(
+                135deg,
+                #FEDA75,
+                #FA7E1E,
+                #D62976,
+                #962FBF,
+                #4F5BD5
+            );
+        }
+
+        /* BOTÃO FECHAR MENU */
+        .fechar-menu {
+            position: absolute;
+            top: 12px;
+            right: 18px;
+            background: none;
+            border: none;
+            color: #D6B879;
+            font-size: 35px;
+            cursor: pointer;
+        }
+
+        /* BOTÃO DO INSTAGRAM NA FOTO */
+        .banner-instagram {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .banner-instagram img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .botao-insta-lirio {
+            position: footer;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            padding: 12px 18px;
+            max-width: 90%;
+            box-sizing: border-box;
+            background: linear-gradient(
+                45deg,
+                #FEDA75,
+                #FA7E1E,
+                #D62976,
+                #962FBF,
+                #4F5BD5
+            );
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+/*css do banner bottoes automaticoa*/
+
+
+.carrossel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carrossel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.6s ease-in-out;
+}
+
+.banner {
+    flex: 0 0 100%;
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Setas de navegação */
+.seta-carrossel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 50%;
+    background: transparent;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.seta-carrossel.anterior {
+    left: 12px;
+}
+
+.seta-carrossel.proximo {
+    right: 12px;
+}
+
+/* Pontinhos */
+
+.indicadores-carrossel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+
+    padding: 12px 0;
+    margin: 0;
+
+    background-color: #263F68;
+}
+
+
+.ponto {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #B9C3D3;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ponto.ativo {
+    width: 23px;
+    border-radius: 10px;
+    background: #D6B879;
+}
+
+
+/* =================================
+   AVALIAÇÕES - LÍRIO PERFUMARIA
+================================= */
+
+.depoimentos-lirio {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 55px 18px;
+  overflow: hidden;
+  background: #07152F;
+  color: #F7F3EA;
+  font-family: inherit;
+}
+
+.depoimentos-lirio * {
+  box-sizing: border-box;
+}
+
+.depoimentos-cabecalho {
+  max-width: 1220px;
+  margin: 0 auto 10px;
+  text-align: center;
+}
+
+.depoimentos-cabecalho h2 {
+  margin: 0 0 14px;
+  color: #F7F3EA;
+  font-size: clamp(25px, 5vw, 36px);
+  line-height: 1.25;
+}
+
+.depoimentos-cabecalho h2 strong {
+  display: block;
+  color: #D6B879;
+}
+
+.depoimentos-cabecalho p {
+  margin: 0;
+  color: #B9C3D3;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.depoimentos-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.depo-janela {
+  width: 100%;
+  max-width: 620px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.depo-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.45s ease;
+}
+
+.depo-card {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  padding: 28px 24px;
+  border: 1px solid rgba(214, 184, 121, 0.45);
+  border-radius: 20px;
+  background: linear-gradient(
+    145deg,
+    #102447,
+    #091832
+  );
+  text-align: center;
+}
+
+.depo-cliente {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.depo-foto {
+  width: 82px;
+  height: 82px;
+  border: 2px solid #D6B879;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #172747;
+}
+
+.depo-identificacao h3 {
+  margin: 0 0 7px;
+  color: #F7F3EA;
+  font-size: 19px;
+}
+
+.depo-estrelas {
+  color: #D6B879;
+  font-size: 20px;
+  letter-spacing: 3px;
+}
+
+.depo-local {
+  display: block;
+  margin-top: 6px;
+  color: #B9C3D3;
+  font-size: 13px;
+}
+
+.depo-texto {
+  margin: 0 auto 18px;
+  color: #F7F3EA;
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.depo-selo {
+  display: inline-block;
+  padding: 7px 12px;
+  border: 1px solid rgba(214, 184, 121, 0.4);
+  border-radius: 30px;
+  color: #D6B879;
+  font-size: 12px;
+}
+
+.depo-whatsapp {
+  display: block;
+  margin-top: 12px;
+  color: #B9C3D3;
+  font-size: 12px;
+}
+
+.depo-seta {
+  display: flex;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid #D6B879;
+  border-radius: 50%;
+  background: #102447;
+  color: #D6B879;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.depo-seta:hover {
+  background: #D6B879;
+  color: #07152F;
+}
+
+.depo-seta:focus-visible,
+.depo-ponto:focus-visible {
+  outline: 2px solid #F7F3EA;
+  outline-offset: 3px;
+}
+
+.depo-indicadores {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 23px;
+}
+
+.depo-ponto {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #52627C;
+  cursor: pointer;
+}
+
+.depo-ponto.ativo {
+  width: 25px;
+  border-radius: 10px;
+  background: #D6B879;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+  .depoimentos-lirio {
+    padding: 42px 12px;
+  }
+
+  .depoimentos-cabecalho {
+    margin-bottom: 24px;
+  }
+
+  .depoimentos-cabecalho p {
+    font-size: 14px;
+  }
+
+  .depoimentos-area {
+    gap: 7px;
+  }
+
+  .depo-janela {
+    border-radius: 16px;
+  }
+
+  .depo-card {
+    padding: 24px 15px;
+    border-radius: 16px;
+  }
+
+  .depo-foto {
+    width: 72px;
+    height: 72px;
+  }
+
+  .depo-texto {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .depo-seta {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .depo-track {
+    transition: none;
+  }
+}
+
+
+
+/* =====================================
+   AJUSTE VISUAL DOS DEPOIMENTOS
+   LÍRIO PERFUMARIA
+===================================== */
+
+/* Área geral */
+.depoimentos-lirio {
+  padding: 45px 20px;
+  overflow: hidden;
+}
+
+/* Título */
+.depoimentos-cabecalho {
+  max-width: 850px;
+  margin: 0 auto 38px;
+}
+
+.depoimentos-cabecalho h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.15;
+}
+
+/* Cartão e setas */
+.depoimentos-area {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.depo-janela {
+  flex: 1;
+  width: auto;
+  max-width: 740px;
+  min-width: 0;
+  border-radius: 24px;
+}
+
+.depo-card {
+  padding: 38px 48px;
+  min-height: 0;
+  border: 2px solid #214779;
+  border-radius: 24px;
+  background: linear-gradient(
+    120deg,
+    #0D2040,
+    #071832
+  );
+  text-align: left;
+}
+
+/* Foto à esquerda e dados à direita */
+.depo-cliente {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.depo-foto {
+  flex: 0 0 155px;
+  width: 155px;
+  height: 155px;
+  border: 3px solid #D6B879;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.depo-identificacao {
+  min-width: 0;
+}
+
+.depo-identificacao h3 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.depo-estrelas {
+  font-size: 30px;
+  letter-spacing: 3px;
+  line-height: 1.3;
+}
+
+.depo-local {
+  margin-top: 10px;
+  font-size: 19px;
+}
+
+/* Comentário abaixo da foto e dos dados */
+.depo-texto {
+  width: 100%;
+  margin: 0 0 22px;
+  font-size: 21px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+/* Selo abaixo do comentário */
+.depo-selo {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  border: 2px solid #294F83;
+  border-radius: 30px;
+  color: #D6B879;
+  font-size: 17px;
+}
+
+/* Setas externas */
+.depo-seta {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border: 2px solid #D6B879;
+  border-radius: 50%;
+  background: transparent;
+  color: #F7F3EA;
+  font-size: 28px;
+}
+
+/* Indicadores */
+.depo-indicadores {
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.depo-ponto {
+  width: 12px;
+  height: 12px;
+  background: #5279AE;
+}
+
+.depo-ponto.ativo {
+  width: 26px;
+  height: 26px;
+  background: #D6B879;
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+  .depoimentos-lirio {
+    padding: 35px 10px;
+  }
+
+  .depoimentos-cabecalho {
+    margin-bottom: 28px;
+    padding: 0 5px;
+  }
+
+  .depoimentos-cabecalho h2 {
+    font-size: 27px;
+  }
+
+  .depoimentos-cabecalho p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .depoimentos-area {
+    gap: 7px;
+  }
+
+  .depo-janela {
+    flex: 1;
+    min-width: 0;
+    border-radius: 17px;
+  }
+
+  .depo-card {
+    padding: 22px 16px;
+    border-radius: 17px;
+  }
+
+  /* Mantém a foto ao lado dos dados no celular */
+  .depo-cliente {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .depo-foto {
+    flex: 0 0 82px;
+    width: 82px;
+    height: 82px;
+  }
+
+  .depo-identificacao h3 {
+    margin-bottom: 6px;
+    font-size: 17px;
+  }
+
+  .depo-estrelas {
+    font-size: 17px;
+    letter-spacing: 1px;
+  }
+
+  .depo-local {
+    margin-top: 5px;
+    font-size: 12px;
+  }
+
+  .depo-texto {
+    margin-bottom: 18px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .depo-selo {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .depo-seta {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+  }
+
+  .depo-indicadores {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .depo-ponto {
+    width: 9px;
+    height: 9px;
+  }
+
+  .depo-ponto.ativo {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Celulares muito estreitos */
+@media (max-width: 360px) {
+  .depoimentos-area {
+    gap: 4px;
+  }
+
+  .depo-seta {
+    flex-basis: 25px;
+    width: 25px;
+    height: 25px;
+    font-size: 13px;
+  }
+
+  .depo-card {
+    padding: 17px 11px;
+  }
+
+  .depo-foto {
+    flex-basis: 68px;
+    width: 68px;
+    height: 68px;
+  }
+
+  .depo-identificacao h3 {
+    font-size: 15px;
+  }
+
+  .depo-estrelas {
+    font-size: 14px;
+  }
+}
+
+
+/* RODAPÉ LÍRIO PERFUMARIA */
+
+.rodape-lirio {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 35px 22px 0;
+  background: #07152F;
+  color: #F7F3EA;
+  border-top: 1px solid #D6B879;
+  font-family: inherit;
+}
+
+.rodape-lirio * {
+  box-sizing: border-box;
+}
+
+.rodape-conteudo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+
+.rodape-coluna h3 {
+  margin: 0 0 15px;
+  color: #D6B879;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.rodape-coluna p {
+  margin: 0 0 14px;
+  color: #D0D7E5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.rodape-coluna a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 11px;
+  color: #D0D7E5;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.rodape-coluna a:hover {
+  color: #D6B879;
+}
+
+.rodape-pagamentos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rodape-pagamentos span {
+  padding: 7px 10px;
+  border: 1px solid #455A7B;
+  border-radius: 5px;
+  background: #102447;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.rodape-direitos {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 10px;
+  border-top: 1px solid rgba(214, 184, 121, 0.35);
+  color: #D0D7E5;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* TABLETS */
+@media (max-width: 800px) {
+  .rodape-conteudo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+/* CELULARES */
+@media (max-width: 520px) {
+  .rodape-lirio {
+    padding: 30px 20px 0;
+  }
+
+  .rodape-conteudo {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .rodape-coluna h3 {
+    font-size: 17px;
+  }
+
+  .rodape-direitos {
+    padding: 18px 0;
+    font-size: 11px;
+  }
+}
+
+
+/* RODAPÉ LÍRIO PERFUMARIA */
+
+.footer {
+    background: #07152F;
+    color: #cd1b51;
+    padding: 30px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 25px;
+    text-align: left;
+}
+
+.footer-coluna {
+    flex: 1;
+    min-width: 180px;
+    text-align: left;
+}
+
+.footer-coluna h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.footer-coluna a {
+    display: block;
+    color: #d4af37;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-coluna a:hover {
+    opacity: 0.8;
+}
+
+.footer-logo {
+    width: 120px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #d4af37;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15);
+    text-align: center;
+    padding: 15px 30px;
+    font-size: .73rem;
+    color: #d4af37;
+}
+
+.social-icons a {
+    color: #D4AF37;
+    font-size: 20px;
+    margin: 0 8px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* FORMAS DE PAGAMENTO */
+
+.formas-pagamento {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.formas-pagamento img {
+    height: 32px;
+    width: auto;
+}
+
+/* SELOS DE SEGURANÇA */
+
+
+.selos-seguranca {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+.selos-seguranca .selo {
+    flex: 0 1 150px;
+    min-width: 0;
+    width: 150px;
+    max-width: calc(50% - 5px);
+    height: 135px;
+    padding: 10px 5px;
+    box-sizing: border-box;
+}
+
+
+.selo:hover {
+    border-color: #555;
+    transform: translateY(-2px);
+}
+
+.cadeado {
+    width: 36px;
+    height: 25px;
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 12px;
+}
+
+.cadeado::before {
+    content: '';
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 10px;
+    border: 4px solid #fff;
+    border-bottom: none;
+    border-radius: 9px 9px 0 0;
+}
+
+.checkmark {
+    width: 10px;
+    height: 9px;
+}
+
+.checkmark path {
+    stroke: #22c55e;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+.ssl-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #ccc;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+    font-family: Arial, sans-serif;
+}
+
+.ssl-texto {
+    font-size: 22px;
+    font-weight: 900;
+    color: #22c55e;
+    line-height: 1;
+    font-family: Arial, sans-serif;
+}
+
+.ssl-bits {
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.selo-rodape {
+    font-size: 10px;
+    color: #777;
+    margin-top: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.google-nome {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    font-family: Arial, sans-serif;
+}
+
+.g-azul { color: #4285f4; }
+.g-verm { color: #ea4335; }
+.g-amar { color: #fbbc04; }
+.g-verd { color: #34a853; }
+
+.google-sub {
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 2px;
+    font-family: Arial, sans-serif;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 25px 18px;
+        gap: 25px;
+    }
+
+    .footer-coluna {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .formas-pagamento {
+        justify-content: flex-start;
+    }
+
+    .selos-seguranca {
+        justify-content: flex-start;
+    }
+
+    .footer-bottom {
+        padding: 15px 5px;
+        line-height: 1.7;
+    }
+}
+
+/* SEÇÃO DE AUTENTICIDADE */
+.autenticidade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 28px 20px;
+    background: #f7f8fb;
+}
+
+.autenticidade-selo {
+    flex: 0 0 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.autenticidade-selo img {
+    display: block;
+    width: 100%;
+    max-width: 85px;
+    height: auto;
+    object-fit: contain;
+}
+
+.autenticidade-texto {
+    max-width: 420px;
+}
+
+.autenticidade-texto h2 {
+    margin: 0 0 8px;
+    color: #101D3A;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.autenticidade-texto p {
+    margin: 0;
+    color: #555d6d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 380px) {
+    .autenticidade {
+        gap: 12px;
+        padding: 22px 14px;
+    }
+
+    .autenticidade-selo {
+        flex-basis: 68px;
+    }
+
+    .autenticidade-selo img {
+        max-width: 68px;
+    }
+
+    .autenticidade-texto h2 {
+        font-size: 16px;
+    }
+
+    .autenticidade-texto p {
+        font-size: 13px;
+    }
+}
+/* FIM DA SEÇÃO DE AUTENTICIDADE */
+
+/* Seção de banner da loja */
+.secao-banner-loja {
+    width: 100%;
+    padding: 25px 0;
+    text-align: center;
+}
+
+/* Imagem do banner */
+.banner-loja {
+    width: 100%;
+}
+
+.banner-loja img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Botão abaixo do banner */
+   body {
+    background-color: #07152F;
+}
+
+/* =========================================
+   LÍRIO PERFUMARIA — CARROSSEL DE MARCAS
+========================================= */
+
+#lirio-marcas {
+    width: 100%;
+    padding: 35px 15px;
+    box-sizing: border-box;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* TÍTULO */
+
+#lirio-marcas .marcas-titulo {
+    text-align: center;
+    color: black;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+/* SUBTÍTULO */
+
+#lirio-marcas .marcas-subtitulo {
+    text-align: center;
+    color: #D6B879;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin: 0 0 22px;
+}
+
+/* ÁREA DO CARROSSEL */
+
+#lirio-marcas .marcas-carrossel {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    margin: auto;
+}
+
+/* CARTÃO RETANGULAR */
+
+#lirio-marcas .marca-cartao {
+    width: 100%;
+    height: 165px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #e8e5dc;
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    padding: 20px 65px;
+
+    opacity: 1;
+    transition: opacity 0.35s ease;
+}
+
+/* LOGOTIPO */
+
+#lirio-marcas .marca-cartao img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 115px;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+/* SETAS */
+
+#lirio-marcas .marca-seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 39px;
+    height: 39px;
+
+    border: 1px solid #D6B879;
+    border-radius: 50%;
+
+    background: #101D3A;
+    color: #ffffff;
+
+    font-size: 25px;
+    line-height: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    z-index: 2;
+
+    transition: background 0.2s, transform 0.2s;
+}
+
+#lirio-marcas .marca-seta:hover {
+    background: #263b65;
+    transform: translateY(-50%) scale(1.06);
+}
+
+#lirio-marcas .marca-anterior {
+    left: 10px;
+}
+
+#lirio-marcas .marca-proxima {
+    right: 10px;
+}
+
+/* INDICADORES */
+
+#lirio-marcas .marcas-indicador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 15px;
+}
+
+#lirio-marcas .marca-ponto {
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #d6d6d6;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#lirio-marcas .marca-ponto.ativo {
+    width: 20px;
+    border-radius: 10px;
+    background: #D6B879;
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    #lirio-marcas {
+        padding: 28px 12px;
+    }
+
+    #lirio-marcas .marcas-cartao {
+        height: 145px;
+    }
+
+    #lirio-marcas .marca-cartao {
+        height: 145px;
+        padding: 20px 55px;
+    }
+
+    #lirio-marcas .marca-cartao img {
+        max-height: 100px;
+    }
+
+    #lirio-marcas .marca-seta {
+        width: 33px;
+        height: 33px;
+        font-size: 21px;
+    }
+
+    #lirio-marcas .marcas-titulo {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =================================
+   BARRA PROMOCIONAL
+================================= */
+
+.barra-promocional {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 32px;
+    background: #D6B879;
+    z-index: 1002;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.barra-janela {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.barra-trilho {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    height: 100%;
+    will-change: transform;
+}
+
+.barra-grupo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    height: 100%;
+}
+
+.barra-grupo span {
+    color: black;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 0 25px;
+    letter-spacing: 0.4px;
+}
+
+/* =================================
+   POSICIONAMENTO DO CABEÇALHO
+================================= */
+
+.cabecalho {
+    top: 32px !important;
+}
+
+/* ==========================================
+   LÍRIO PERFUMARIA — COMO COMPRAR
+   Mesma identidade do site: azul-marinho #101D3A
+   e dourado #D6B879, fonte Arial.
+========================================== */
+
+.como-comprar {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Botão/título "Como Comprar" */
+.como-comprar-botao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 56px;
+    padding: 0 24px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+@media (hover: hover) {
+    .como-comprar-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+.como-comprar-seta {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+/* Quando aberto, a seta vira para cima */
+.como-comprar.aberto .como-comprar-seta {
+    transform: rotate(180deg);
+}
+
+/* Texto com os passos — escondido até clicar */
+.como-comprar-texto {
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #D6B879;
+    border-top: none;
+    border-radius: 0 0 3px 3px;
+    box-sizing: border-box;
+}
+
+.como-comprar-passos {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    counter-reset: passo;
+}
+
+.como-comprar-passos li {
+    counter-increment: passo;
+    margin: 0 0 16px;
+    padding-left: 44px;
+    position: relative;
+    color: #101D3A;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.como-comprar-passos li::before {
+    content: counter(passo);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: #D6B879;
+    border-radius: 50%;
+    color: #101D3A;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.como-comprar-passos li:last-child {
+    margin-bottom: 0;
+}
+
+.como-comprar-link {
+    color: #101D3A;
+    font-weight: 700;
+    word-break: break-all;
+}
+
+.como-comprar-chamada {
+    margin: 24px 0 12px;
+    text-align: center;
+    color: #101D3A;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.como-comprar-obs {
+    margin: 0;
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+      
+</style>
+</head>
+<body>
+
+<!-- ==============================
+     BARRA PROMOCIONAL
+================================== -->
+<div class="barra-promocional" id="barraPromocional">
+    <div class="barra-janela">
+        <div class="barra-trilho" id="barraTrilho">
+
+            <div class="barra-grupo">
+                <span> 🇧🇷 Enviamos para todo o Brasil 🇧🇷 </span>
+                <span> 💎 Perfumes árabes e importados 💎 </span>
+                <span> 🎫 Descontos especiais para quem segue 🎫 </span>
+                <span> 🎧 Atendimento personalizado 🎧 </span>
+                <span> 🌸 Conheça nossas fragrâncias 🌸 </span>
+                <span> 💳 Parcelamento em até 5x no cartão 💳 </span>
+                <span> 📦 Código de rastreio 📦 </span>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+    <!-- =========================
+         HTML — CONTEÚDO DA PÁGINA
+    ========================== -->
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <button class="botao-menu" onclick="abrirMenu()">☰</button>
+
+        <div class="logo">
+            <img
+                src="https://i.postimg.cc/bwTw8kGM/1-20260712-165229-0000.png"
+                alt="Lírio Perfumaria">
+        </div>
+    </header>
+
+    <!-- MENU LATERAL -->
+    <div
+        class="fundo-menu"
+        id="fundoMenu"
+        onclick="fecharMenu()">
+    </div>
+
+    <nav class="menu-lateral" id="menuLateral">
+        <button class="fechar-menu" onclick="fecharMenu()">×</button>
+
+        <h2>LÍRIO PERFUMARIA</h2>
+        <p class="subtitulo-menu">Conheça nossos canais</p>
+
+        <a href="https://chat.whatsapp.com/J1s3Rqf8jMw3yrt1it5sGU?s=sh&p=a&iam=2" target="_blank">
+            Entrar no grupo VIP
+        </a>
+
+        <a href="https://wa.me/message/Y3IUPTLZ4KBYG1" target="_blank">
+            WhatsApp da Lírio
+        </a>
+
+        
+
+        <a
+            href="https://www.instagram.com/lirioperfumaria/"
+            target="_blank">
+            Visite o nosso Instagram
+        </a>
+
+        <section>
+            <div class="footer-bottom">
+                <p>_______________________________</p>
+                © Copyright 2024 Lírio Perfumaria | Todos os direitos reservados.
+            </div>
+        </section>
+    </nav>
+
+    <!-- CARROSSEL DE BANNERS -->
+    
+<section class="carrossel">
+
+    <div class="carrossel-track">
+
+        <div class="banner">
+            <img
+                src="https://i.postimg.cc/9FkMhDxd/file-00000000101c820eb72516274b52d48b.png"
+                alt="Banner promocional 1">
+        </div>
+
+        <div class="banner">
+            <img src="https://i.postimg.cc/hvr2mFYK/file-0000000027cc81f493cf4d1cbae63eca.png" alt="Banner promocional 2">
+        </div>
+
+        <div class="banner">
+            <img src="https://i.postimg.cc/hj7jhcfz/file-00000000ce6c820e811f7bd5d48cd0c0.png" alt="Banner promocional 3">
+        </div>
+
+    </div>
+
+    <!-- Botão anterior -->
+    <button class="seta-carrossel anterior"
+        type="button"
+        aria-label="Banner anterior">
+        &#10094;
+    </button>
+
+    <!-- Botão próximo -->
+    <button class="seta-carrossel proximo"
+        type="button"
+        aria-label="Próximo banner">
+        &#10095;
+    </button>
+
+    <!-- Indicadores -->
+    <div class="indicadores-carrossel">
+
+        <button class="ponto ativo"
+            type="button"
+            aria-label="Ir para o banner 1"></button>
+
+        <button class="ponto"
+            type="button"
+            aria-label="Ir para o banner 2"></button>
+
+        <button class="ponto"
+            type="button"
+            aria-label="Ir para o banner 3"></button>
+
+    </div>
+
+</section>
+
+  
+
+<style>
+#lirio-widget {
+  display: flex;
+  justify-content: center;
+  padding: 25px 10px;
+  font-family: Arial, sans-serif;
+}
+
+#lirio-box {
+  position: relative;
+  width: 280px;
+  max-width: 90vw;
+  text-align: center;
+}
+
+#lirio-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
+  image-rendering: pixelated;
+  touch-action: manipulation;
+}
+
+/* PRIMEIRA MENSAGEM */
+#lirio-label {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative;
+  z-index: 10;
+  margin: 10px auto 0;
+  width: fit-content;
+  max-width: 95%;
+  padding: 7px 12px;
+  color: blue;
+  background: white;
+  border: 1px solid blue;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .3px;
+  animation: lirio-pulse 2s infinite;
+  box-sizing: border-box;
+}
+
+@keyframes lirio-pulse {
+  50% { opacity: .65; }
+}
+
+/* SETA DOURADA */
+#lirio-seta {
+  display: block;
+  color: white;
+  font-size: 25px;
+  line-height: 25px;
+  margin: 0 auto -3px;
+  animation: lirio-apontar 1s infinite ease-in-out;
+}
+
+@keyframes lirio-apontar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* SEGUNDA MENSAGEM */
+#lirio-popup {
+  position: absolute;
+  top: 49%;
+  left: 50%;
+  width: 65%;
+  max-width: 190px;
+  box-sizing: border-box;
+  padding: 8px;
+  background: rgba(16,29,58,.96);
+  border: 1px solid blue;
+  border-radius: 8px;
+  color: white;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(.85);
+  transition: .6s ease;
+  z-index: 5;
+}
+
+#lirio-popup.visivel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+#lirio-popup p {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0 0 7px;
+  font-weight: normal;
+}
+
+#lirio-popup a {
+  display: block;
+  padding: 15px 5px;
+  border-radius: 5px;
+  background: yellow;
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 8px;
+  line-height: 1.35;
+}
+</style>
+
+<div id="lirio-widget">
+  <div id="lirio-box">
+
+    <!-- SETA -->
+    <div id="lirio-seta">↓</div>
+
+    <!-- LÍRIO -->
+    <canvas
+      id="lirio-canvas"
+      width="160"
+      height="130"
+      aria-label="Lírio branco. Clique para florescer ou fechar">
+    </canvas>
+
+    <!-- PRIMEIRA MENSAGEM -->
+    <div id="lirio-label">
+      CLIQUE NO LÍRIO PARA QUE ELE FLORESÇA
+    </div>
+
+    <!-- SEGUNDA MENSAGEM -->
+    <div id="lirio-popup">
+      <p>
+        Descubra a melhor fragrância para você!
+      </p>
+
+      <a href="https://lirioperfumaria.offstore.me"
+         target="_blank"
+         rel="noopener noreferrer">
+        CLIQUE AQUI!
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(() => {
+
+const canvas = document.getElementById("lirio-canvas");
+const ctx = canvas.getContext("2d");
+
+const label = document.getElementById("lirio-label");
+const seta = document.getElementById("lirio-seta");
+const popup = document.getElementById("lirio-popup");
+
+let abertura = 0;
+let objetivo = 0;
+let clicado = false;
+let popupTimer = null;
+
+const angulos = [-120, -60, 0, 60, 120, 180];
+
+function desenharPetala(angulo, progresso, indice) {
+
+  ctx.save();
+
+  ctx.translate(80, 69);
+
+  ctx.rotate(
+    angulo * Math.PI / 180 * progresso
+  );
+
+  const escala = 0.68 + progresso * 0.32;
+  ctx.scale(escala, escala);
+
+  ctx.beginPath();
+  ctx.moveTo(-3, 0);
+  ctx.lineTo(-11, -9);
+  ctx.lineTo(-19, -24);
+  ctx.lineTo(-17, -34);
+  ctx.lineTo(-9, -43);
+  ctx.lineTo(0, -51);
+  ctx.lineTo(9, -43);
+  ctx.lineTo(17, -34);
+  ctx.lineTo(19, -24);
+  ctx.lineTo(11, -9);
+  ctx.lineTo(3, 0);
+  ctx.closePath();
+
+  ctx.fillStyle = indice % 2 === 0
+    ? "#FFFFFF"
+    : "#F3F0E9";
+
+  ctx.fill();
+
+  ctx.strokeStyle = "#AFAFAF";
+  ctx.lineWidth = 2;
+  ctx.lineJoin = "miter";
+  ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(0, -5);
+  ctx.lineTo(0, -43);
+  ctx.strokeStyle = "#FFFFFF";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  ctx.fillStyle = "#D8D4CC";
+  ctx.fillRect(-3, -27, 3, 9);
+
+  ctx.restore();
+}
+
+function desenharMiolo() {
+
+  ctx.save();
+  ctx.translate(80, 69);
+
+  ctx.strokeStyle = "#D6B879";
+  ctx.lineWidth = 2;
+
+  const estames = [
+    [-9, -20],
+    [0, -28],
+    [9, -20]
+  ];
+
+  estames.forEach(([x, y]) => {
+
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.quadraticCurveTo(x, y + 8, x, y);
+    ctx.stroke();
+
+    ctx.fillStyle = "#F3D38A";
+    ctx.beginPath();
+    ctx.arc(x, y, 2.5, 0, Math.PI * 2);
+    ctx.fill();
+
+  });
+
+  ctx.restore();
+}
+
+function desenhar() {
+
+  ctx.clearRect(0, 0, 160, 130);
+
+  angulos.forEach((angulo, indice) => {
+    desenharPetala(angulo, abertura, indice);
+  });
+
+  desenharMiolo();
+}
+
+function animar() {
+
+  abertura += (objetivo - abertura) * 0.07;
+
+  if (Math.abs(objetivo - abertura) < 0.001) {
+    abertura = objetivo;
+  }
+
+  desenhar();
+
+  requestAnimationFrame(animar);
+}
+
+function abrirLirio() {
+
+  clicado = true;
+  objetivo = 1;
+
+  label.style.setProperty("display", "none", "important");
+  seta.style.display = "none";
+
+  clearTimeout(popupTimer);
+
+  popup.classList.remove("visivel");
+
+  popupTimer = setTimeout(() => {
+
+    if (clicado) {
+      popup.classList.add("visivel");
+    }
+
+  }, 900);
+}
+
+function fecharLirio() {
+
+  clicado = false;
+  objetivo = 0;
+
+  clearTimeout(popupTimer);
+
+  popup.classList.remove("visivel");
+
+  label.style.setProperty("display", "block", "important");
+  seta.style.display = "block";
+}
+
+canvas.addEventListener("click", () => {
+
+  if (clicado) {
+    fecharLirio();
+  } else {
+    abrirLirio();
+  }
+
+});
+
+desenhar();
+animar();
+
+})();
+</script>
+
+<!--FIM DO SCRIPT DO LÍRIO-->
+
+  
+<!--CATEGORIA ARABES-->
+<section class="vitrine-produtos" id="secao-arabes">
+
+  <h2
+    class="vitrine-titulo"
+    id="titulo-produtos"
+  >
+    Árabes
+  </h2>
+
+  <div
+    id="lista-produtos"
+    class="produtos-grid"
+  >
+  </div>
+
+</section>
+
+  <!-- ==========================================
+     LÍRIO PERFUMARIA — COMO COMPRAR
+     Cole este bloco no meio da página, onde você
+     quer que apareça o "Como Comprar".
+
+     Chame o CSS no <head>:
+       <link rel="stylesheet" href="como-comprar.css">
+     Chame o JS no final da página, com defer:
+       <script src="como-comprar.js" defer></script>
+========================================== -->
+
+<section class="como-comprar" id="secao-como-comprar">
+
+  <button
+    type="button"
+    class="como-comprar-botao"
+    id="botao-como-comprar"
+    aria-expanded="false"
+    aria-controls="texto-como-comprar"
+  >
+    <span>Como Comprar?</span>
+    <span class="como-comprar-seta" aria-hidden="true">▼</span>
+  </button>
+
+  <div
+    class="como-comprar-texto"
+    id="texto-como-comprar"
+    hidden
+  >
+    <ol class="como-comprar-passos">
+      <li>
+        <strong>1º passo:</strong>
+        Você acessa nosso site:
+        <a href="https://lirioperfumaria.offstore.me" class="como-comprar-link">https://lirioperfumaria.offstore.me</a>
+      </li>
+      <li>
+        <strong>2º passo:</strong>
+        você navega pelo nosso site até encontrar o perfume desejado.
+      </li>
+      <li>
+        <strong>3º passo:</strong>
+        quando encontrar o seu perfume, é só clicar em "Comprar". Você será
+        redirecionado para o WhatsApp da Lírio. Lá, nossa equipe finalizará
+        o seu pedido e o seu pagamento por Pix, cartão de crédito ou como
+        você desejar pagar.
+      </li>
+      <li>
+        <strong>4º passo:</strong>
+        após a confirmação do pagamento, o seu pedido será separado,
+        embalado e enviado, e o código de rastreio será enviado para o seu
+        WhatsApp ou para o seu e-mail, se você preferir!
+      </li>
+    </ol>
+
+    <p class="como-comprar-chamada">Agora vamos às compras? 💕</p>
+
+    <p class="como-comprar-obs">
+      Obs: qualquer dúvida é só chamar a equipe da Lírio pelo Zap ou pelo Instagram!
+    </p>
+  </div>
+
+</section>
+
+<!--CATEGORIA IMPORTADOS-->
+  <section class="vitrine-produtos" id="secao-importados">
+
+  <h2
+    class="vitrine-titulo"
+    id="titulo-produtos-importados"
+  >
+    Importados
+  </h2>
+
+  <div
+    id="lista-produtos-importados"
+    class="produtos-grid"
+  >
+  </div>
+
+</section>
+
+
+  <!-- SEÇAO DO BANNER E REDIRECIONAMENTO SITE-->
+  
+<section class="secao-banner-loja">
+
+    <div class="banner-loja">
+        <img
+            src="https://i.postimg.cc/c4HP64B5/As-melhores-fragrancias-Para-todos-os-momentos-20261102-154205-0000.png"
+            alt="Conheça a loja virtual da Lírio Perfumaria"
+        >
+    </div>
+
+</section>
+  <!-- fim da seção-->
+
+  <!-- AVALIAÇÕES DOS CLIENTES - LÍRIO -->
+<section class="depoimentos-lirio" id="depoimentos">
+
+  <div class="depoimentos-cabecalho">
+    <h3>
+      O que nossos clientes dizem sobre a Lírio Perfumaria?
+    </h3>
+
+    <p>
+      A sua confiança nos motiva a continuar
+      trazendo o melhor em perfumes árabes e importados. obs:É colocado o @ das REDES SOCIAIS somente com a autorização dos nossos clientes, mais info em:políticas de feedback
+    </p>
+  </div>
+
+  <div class="depoimentos-area">
+
+    <button
+      class="depo-seta depo-anterior"
+      type="button"
+      aria-label="Depoimento anterior">
+      &#10094;
+    </button>
+
+    <div class="depo-janela">
+      <div class="depo-track">
+        <!-- Os depoimentos serão inseridos pelo JavaScript -->
+      </div>
+    </div>
+
+    <button
+      class="depo-seta depo-proximo"
+      type="button"
+      aria-label="Próximo depoimento">
+      &#10095;
+    </button>
+
+  </div>
+
+  <div class="depo-indicadores">
+    <!-- Os indicadores serão criados pelo JavaScript -->
+  </div>
+
+</section>
+<!-- FIM DAS AVALIAÇÕES -->
+
+  
+<!--CATEGORIA FEMININOS-->
+  <section class="vitrine-produtos" id="secao-femininos">
+
+  <h2
+    class="vitrine-titulo"
+    id="titulo-produtos-femininos"
+  >
+    Perfumes femininos
+  </h2>
+
+  <div
+    id="lista-produtos-femininos"
+    class="produtos-grid"
+  >
+  </div>
+
+</section>
+
+
+<!-- =========================================
+     SEÇÃO DE MARCAS — LÍRIO PERFUMARIA
+========================================= -->
+
+<section id="lirio-marcas">
+
+    <h2 class="marcas-titulo">
+         Só na Lírio Perfumaria
+    </h2>
+
+    <p class="marcas-subtitulo">
+        CONHEÇA AS MARCAS QUE TRABALHAMOS
+    </p>
+
+    <div class="marcas-carrossel">
+
+        <button
+            class="marca-seta marca-anterior"
+            type="button"
+            aria-label="Marca anterior">
+            &#8249;
+        </button>
+
+        <!-- A LOGO SERÁ INSERIDA PELO JAVASCRIPT -->
+        <div
+            class="marca-cartao"
+            id="marca-cartao">
+        </div>
+
+        <button
+            class="marca-seta marca-proxima"
+            type="button"
+            aria-label="Próxima marca">
+            &#8250;
+        </button>
+
+    </div>
+
+    <div
+        class="marcas-indicador"
+        id="marcas-indicador">
+    </div>
+
+</section>
+
+<!--CATEGORIA MASCULINOS-->
+   <section class="vitrine-produtos" id="secao-masculinos">
+
+  <h2
+    class="vitrine-titulo"
+    id="titulo-produtos-masculinos"
+  >
+    Perfumes masculinos
+  </h2>
+
+  <div
+    id="lista-produtos-masculinos"
+    class="produtos-grid"
+  >
+  </div>
+
+</section>
+
+
+
+<!-- SEÇÃO DE AUTENTICIDADE -->
+<section class="autenticidade">
+    <div class="autenticidade-selo">
+        <img 
+            src="https://i.postimg.cc/XJP8F5vN/img-8167871620808163551-1774478997-3521b022b32d8477004ccbab90f3fa4c1774478997.jpg"
+            alt="Selo ADIPEC"
+        >
+    </div>
+
+    <div class="autenticidade-texto">
+        <h2>Você já ouviu falar no selo ADIPEC? </h2>
+
+        <p>O selo ADIPEC é um selo de garantia de procedência e qualidade associado a perfumes importados comercializados por empresas associadas à ADIPEC.</p>
+          
+            <p>Trabalhamos com perfumes originais e prezamos
+            pela procedência e autenticidade dos nossos produtos.
+        </p>
+    </div>
+</section>
+<!-- FIM DA SEÇÃO DE AUTENTICIDADE -->
+
+
+    <!-- HISTÓRIA DA LÍRIO -->
+    <section class="historia-lirio">
+
+        <div class="foto-fundadora">
+            <img
+                src="https://i.postimg.cc/4yvgXdVX/IMG-20261008-WA0373.jpg"
+                alt="Fundadora da Lírio Perfumaria">
+
+            <a
+                href="https://www.instagram.com/_lirieell?dlrf=b29yOXE4NHNxbHZy"
+                target="_blank"
+                class="botao-insta-lirio">
+                @_Lireell
+            </a>
+        </div>
+
+        <div class="logo-historia">
+            <img
+                src="https://i.postimg.cc/d1wfYBQ3/file-000000005f88820ebb92d6be49dbced4.png"
+                alt="Lírio Perfumaria">
+        </div>
+
+        <div class="card-historia">
+            <h2>Onde a Lírio começou</h2>
+            <div class="linha-decorativa"></div>
+
+            <p>Toda grande história começa com um sonho...</p>
+
+            <p>
+                A Lírio Perfumaria nasceu de um sonho,
+                da paixão por fragrâncias e do desejo
+                de levar elegância, personalidade e
+                experiências especiais para cada pessoa.
+            </p>
+
+            <p>
+                Mais do que uma perfumaria, somos uma
+                marca construída com dedicação, carinho
+                e o propósito de transformar cada
+                fragrância em uma experiência única.
+            </p>
+
+            <p>
+                Seja bem-vindo à nossa história.
+                Será um prazer fazer parte da sua!
+            </p>
+        </div>
+    </section>
+<!--FIM DA SEÇÃO HISTÓRIA-->
+
+   
+ <!--INICIO BOTÕES DOS CANAIS DE VENDA -->
+    <section style="
+        width: 100%;
+        box-sizing: border-box;
+        padding: 45px 20px;
+        background: #263F68;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    ">
+
+        <h2 style="
+            color: yellow;
+            font-size: 27px;
+            line-height: 1.3;
+            margin: 0 0 12px;
+        ">
+            Conheça todos os nossos canais de venda
+        </h2>
+
+        <p style="
+            color: #E8EDF5;
+            font-size: 15px;
+            line-height: 1.7;
+            max-width: 500px;
+            margin: 0 auto 28px;
+        ">
+            Escolha seu canal favorito para conhecer nossas fragrâncias,
+            acompanhar novidades e falar com a Lírio.
+        </p>
+
+        <div style="
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        ">
+
+            <a
+                href="https://chat.whatsapp.com/J1s3Rqf8jMw3yrt1it5sGU?s=sh&p=a&iam=2"
+                target="_blank"
+                style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    box-sizing: border-box;
+                    min-height: 55px;
+                    padding: 12px;
+                    background: #25D366;
+                    color: yellow;
+                    border: 1px solid #D6B879;
+                    border-radius: 8px;
+                    text-decoration: none;
+                    text-align: center;
+                    font-size: 14px;
+                    font-weight: bold;
+                ">
+                Entre em nosso grupo VIP
+            </a>
+
+            <a
+                href="https://wa.me/message/Y3IUPTLZ4KBYG1"
+                target="_blank"
+                style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    box-sizing: border-box;
+                    min-height: 55px;
+                    padding: 12px;
+                    background: #25D366;
+                    color: #FFFFFF;
+                    border: 1px solid #168C4A;
+                    border-radius: 8px;
+                    text-decoration: none;
+                    text-align: center;
+                    font-size: 14px;
+                    font-weight: bold;
+                ">
+                WhatsApp da Lírio
+            </a>
+
+            <a
+                href="https://www.instagram.com/lirioperfumaria/"
+                target="_blank"
+                style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    box-sizing: border-box;
+                    min-height: 55px;
+                    padding: 12px;
+                    background: linear-gradient(
+                        45deg,
+                        #FEDA75,
+                        #FA7E1E,
+                        #D62976,
+                        #962FBF,
+                        #4F5BD5
+                    );
+                    color: #FFFFFF;
+                    border: 1px solid #C13584;
+                    border-radius: 8px;
+                    text-decoration: none;
+                    text-align: center;
+                    font-size: 14px;
+                    font-weight: bold;
+                ">
+                Siga no Instagram
+            </a>
+
+        </div>
+    </section>
+ 
+
+<!--POR QUE COMPRAR COM A LÍRIO -->
+    <section class="porque-lirio">
+        <h2>Por que comprar com a Lírio?</h2>
+
+        <p class="porque-subtitulo">
+            Sua experiência é nossa prioridade.
+            Cuidamos de cada detalhe para você!
+        </p>
+
+        <div class="card-beneficios">
+
+            <div class="grade-beneficios">
+
+                <div class="beneficio-item">
+                    <span class="beneficio-icone">♡</span>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Atendimento pensado especialmente para você.</p>
+                </div>
+
+                <div class="beneficio-item">
+                    <span class="beneficio-icone">🎁</span>
+                    <h3>Embalagem Cuidadosa</h3>
+                    <p>Preparamos cada pedido com carinho e atenção.</p>
+                </div>
+
+                <div class="beneficio-item">
+                    <span class="beneficio-icone">💬</span>
+                    <h3>Suporte Pré e Pós-venda</h3>
+                    <p>Estamos com você antes e depois da compra pelo WhatsApp.</p>
+                </div>
+
+                <div class="beneficio-item">
+                    <span class="beneficio-icone">📦</span>
+                    <h3>Código de Rastreio</h3>
+                    <p>Acompanhe o caminho do seu pedido até você.</p>
+                </div>
+
+                <div class="beneficio-item">
+                    <span class="beneficio-icone">✓</span>
+                    <h3>Procedência e Autenticidade</h3>
+                    <p>Compromisso com a procedência e autenticidade dos produtos.</p>
+                </div>
+
+            </div>
+
+            <!-- TRANSPORTADORAS -->
+            <div class="parceiros-envio">
+
+                <img
+                    src="https://i.postimg.cc/d1wfYBQ3/file-000000005f88820ebb92d6be49dbced4.png"
+                    alt="Lírio Perfumaria"
+                    style="width: 120px; height: auto; display: center;">
+
+                <h3>Nossas opções de envio</h3>
+                <p>Seu pedido chega até você com cuidado e segurança.</p>
+
+                <div class="grade-transportadoras">
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/zfwXtc4j/logo-jet-express-transparente.png"
+                            alt="J&T Express">
+                        <span>J&T Express</span>
+                    </div>
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/6pP4Cgn4/file-00000000f668820ebe48c9d51fcdb754.png"
+                            alt="Jadlog">
+                        <span>Jadlog</span>
+                    </div>
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/7L2h0N3X/file-000000001e24820e81f56a87240a7aa6.png"
+                            alt="Correios">
+                        <span>Correios</span>
+                    </div>
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/hG5wW967/super-origin-horiz-1.png"
+                            alt="SuperFrete">
+                        <span>SuperFrete</span>
+                    </div>
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/XqcQJFHs/Melhor-Envio-Bicolor-Positivo.png"
+                            alt="Melhor Envio">
+                        <span>Melhor Envio</span>
+                    </div>
+
+                    <div class="transportadora">
+                        <img
+                            src="https://i.postimg.cc/Gtmfw4t4/file-000000009738820ebe9e47cb24a16afe.png"
+                            alt="Loggi">
+                        <span>Loggi</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+  
+<!-- RODAPÉ LÍRIO PERFUMARIA -->
+<footer class="footer">
+
+  <!-- LOGO E DESCRIÇÃO -->
+  <div class="footer-coluna">
+    <img
+      src="https://i.postimg.cc/bwTw8kGM/1-20260712-165229-0000.png"
+      alt="Logo Lírio Perfumaria"
+      class="footer-logo">
+
+    <p>
+      A Lírio Perfumaria oferece fragrâncias selecionadas
+      para quem busca elegância, qualidade e sofisticação.
+    </p>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/lirioperfumaria/"
+         target="_blank" rel="noopener"
+         aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="https://wa.me/5591985033038"
+         target="_blank" rel="noopener"
+         aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- INSTITUCIONAL -->
+  <div class="footer-coluna">
+    <h3>Institucional</h3>
+    <a href="direitos-autorais.html">direitos autorais dos comentários de feedback</a>
+    <a href="sobre-nos.html">Sobre a Lírio Perfumaria</a>
+    <a href="politica-de-privacidade.html">Política de Privacidade</a>
+    <a href="politica-de-envio.html">Política de Envios e Devoluções</a>
+  </div>
+
+  <!-- FORMAS DE PAGAMENTO -->
+  <div class="footer-coluna">
+    <h3>Formas de Pagamento</h3>
+
+    <div class="formas-pagamento">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/visa.svg" alt="Visa">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/mastercard.svg" alt="Mastercard">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/amex.svg" alt="American Express">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/elo.svg" alt="Elo">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/hipercard.svg" alt="Hipercard">
+      <img src="https://cdn.jsdelivr.net/gh/aaronfagan/svg-credit-card-payment-icons/flat/paypal.svg" alt="PayPal">
+      <img src="https://logospng.org/download/pix/logo-pix-icone-512.png" alt="Pix">
+    </div>
+  </div>
+
+  <!-- SELOS DE SEGURANÇA -->
+  <div class="footer-coluna">
+    <h3>Selos de Segurança</h3>
+
+    <div class="selos-seguranca">
+
+      <a class="selo"
+         href="https://www.ssllabs.com/ssltest/analyze.html?d=seusite.com.br"
+         target="_blank" rel="noopener noreferrer"
+         title="Verificar certificado SSL">
+
+        <div style="display:flex;flex-direction:column;align-items:center;margin-bottom:8px;">
+          <div class="cadeado">
+            <svg class="checkmark" viewBox="0 0 16 16">
+              <path d="M3 8 L6.5 12 L13 5"/>
+            </svg>
+          </div>
+        </div>
+
+        <span class="ssl-label">SITE SEGURO</span>
+        <span class="ssl-texto">SSL</span>
+        <span class="ssl-bits">256 BITS</span>
+        <span class="selo-rodape">Clique para verificar</span>
+      </a>
+
+      <a class="selo"
+         href="https://transparencyreport.google.com/safe-browsing/search?url=seusite.com.br"
+         target="_blank" rel="noopener noreferrer"
+         title="Google Safe Browsing">
+
+        <svg style="margin-bottom:6px;" width="52" height="60"
+             viewBox="0 0 52 60" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+          <path d="M26 2 L50 13 L50 35 Q50 52 26 60 Q2 52 2 35 L2 13 Z" fill="#34a853"/>
+          <path d="M26 6 L46 16 L46 35 Q46 50 26 57 Q6 50 6 35 L6 16 Z" fill="#fbbc04"/>
+          <path d="M26 10 L42 19 L42 35 Q42 48 26 54 Q10 48 10 35 L10 19 Z" fill="#34a853"/>
+          <circle cx="26" cy="37" r="4" fill="white"/>
+          <path d="M18 30 Q26 23 34 30" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M13 24 Q26 15 39 24" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+        </svg>
+
+        <div class="google-nome">
+          <span class="g-azul">G</span><span class="g-verm">o</span><span class="g-amar">o</span><span class="g-azul">g</span><span class="g-verd">l</span><span class="g-verm">e</span>
+        </div>
+
+        <div class="google-sub">Safe Browsing</div>
+        <span class="selo-rodape">Clique para verificar</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    © Copyright 2024 Lírio Perfumaria | Todos os direitos reservados.
+  </div>
+
+</footer>
+<!-- FIM DO RODAPÉ -->
+
+
+<!-- BOTÃO FLUTUANTE WHATSAPP - LÍRIO PERFUMARIA -->
+<a
+  href="https://wa.me/5591985033038?text=Ol%C3%A1%2C%20L%C3%ADrio%20Perfumaria!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20perfumes."
+  class="whatsapp-flutuante"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Fale com a Lírio Perfumaria pelo WhatsApp"
+>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 .5C7.45.5.5 7.42.5 15.94c0 2.73.72 5.4 2.08 7.76L.4 31.5l8.02-2.1a15.6 15.6 0 0 0 7.57 1.93h.01c8.54 0 15.5-6.93 15.5-15.45A15.37 15.37 0 0 0 16 .5zm0 28.2a12.8 12.8 0 0 1-6.53-1.78l-.47-.28-4.76 1.25 1.27-4.62-.31-.48a12.75 12.75 0 0 1-1.96-6.85C3.24 8.9 8.97 3.2 16 3.2c3.4 0 6.6 1.32 9 3.72a12.64 12.64 0 0 1 3.73 9c0 7.04-5.73 12.78-12.73 12.78zm7-9.56c-.38-.19-2.22-1.1-2.57-1.22-.35-.13-.6-.19-.85.19-.25.38-.97 1.22-1.19 1.47-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.04-1.88-1.12-1-1.88-2.23-2.1-2.6-.22-.38-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.09-.19-.85-2.04-1.16-2.79-.3-.73-.61-.63-.85-.64h-.73c-.25 0-.66.09-1 .47-.35.38-1.31 1.28-1.31 3.13s1.34 3.63 1.53 3.88c.19.25 2.63 4 6.37 5.6.89.38 1.58.61 2.12.78.89.28 1.7.24 2.34.15.71-.1 2.22-.91 2.53-1.79.32-.88.32-1.63.22-1.79-.09-.16-.34-.25-.72-.44z"/>
+  </svg>
+</a>
+
+<style>
+.whatsapp-flutuante {
+  position: fixed;
+  right: 20px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background: #25D366;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  animation: pulsar-whatsapp 2s infinite;
+}
+
+.whatsapp-flutuante svg {
+  width: 34px;
+  height: 34px;
+}
+
+.whatsapp-flutuante:hover {
+  transform: scale(1.12);
+}
+
+@keyframes pulsar-whatsapp {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37,211,102,0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(37,211,102,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37,211,102,0);
+  }
+}
+
+@media (max-width: 480px) {
+  .whatsapp-flutuante {
+    width: 65px;
+    height: 65px;
+    right: 15px;
+    bottom: 35px;
+  }
+}
+</style>
+
+
+    <!-- =========================
+         JAVASCRIPT — MENU LATERAL
+    ========================== -->
+    <script>
+        function abrirMenu() {
+            document
+                .getElementById("menuLateral")
+                .classList.add("ativo");
+
+            document
+                .getElementById("fundoMenu")
+                .classList.add("ativo");
+        }
+
+        function fecharMenu() {
+            document
+                .getElementById("menuLateral")
+                .classList.remove("ativo");
+
+            document
+                .getElementById("fundoMenu")
+                .classList.remove("ativo");
+        }
+    </script>
+
+  
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const track = document.querySelector(".carrossel-track");
+    const banners = document.querySelectorAll(".carrossel .banner");
+    const pontos = document.querySelectorAll(".carrossel .ponto");
+    const anterior = document.querySelector(".carrossel .anterior");
+    const proximo = document.querySelector(".carrossel .proximo");
+
+    if (!track || banners.length === 0) return;
+
+    let indice = 0;
+    let intervalo;
+
+    function mostrarBanner(numero) {
+        indice = (numero + banners.length) % banners.length;
+
+        track.style.transform =
+            `translateX(-${indice * 100}%)`;
+
+        pontos.forEach(function (ponto, i) {
+            ponto.classList.toggle("ativo", i === indice);
+        });
+    }
+
+    function iniciarAutomatico() {
+        clearInterval(intervalo);
+
+        intervalo = setInterval(function () {
+            mostrarBanner(indice + 1);
+        }, 5000);
+    }
+
+    anterior.addEventListener("click", function () {
+        mostrarBanner(indice - 1);
+        iniciarAutomatico();
+    });
+
+    proximo.addEventListener("click", function () {
+        mostrarBanner(indice + 1);
+        iniciarAutomatico();
+    });
+
+    pontos.forEach(function (ponto, i) {
+        ponto.addEventListener("click", function () {
+            mostrarBanner(i);
+            iniciarAutomatico();
+        });
+    });
+
+    mostrarBanner(0);
+    iniciarAutomatico();
+
+});
+</script>
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const trilho = document.getElementById("barraTrilho");
+    const janela = document.querySelector(".barra-janela");
+
+    if (!trilho || !janela) return;
+
+    const grupo = trilho.querySelector(".barra-grupo");
+    const velocidade = 95;
+
+    // DUPLICA AS MENSAGENS
+    const clone = grupo.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    trilho.appendChild(clone);
+
+    let posicao = 0;
+    let tempoAnterior = 0;
+    let largura = grupo.offsetWidth;
+
+    // MOVIMENTO CONTÍNUO
+    function animar(tempo) {
+
+        const delta = tempoAnterior
+            ? (tempo - tempoAnterior) / 1000
+            : 0;
+
+        tempoAnterior = tempo;
+        posicao += velocidade * Math.min(delta, 0.05);
+
+        if (posicao >= largura) posicao = 0;
+
+        trilho.style.transform =
+            `translateX(-${posicao}px)`;
+
+        requestAnimationFrame(animar);
+    }
+
+    window.addEventListener("resize", () => {
+        largura = grupo.offsetWidth;
+    });
+
+    requestAnimationFrame(animar);
+
+});
+</script>
+
+
+  <!-- COMO COMPRAR -->
+<script>
+(function () {
+    var secao = document.getElementById("secao-como-comprar");
+    var botao = document.getElementById("botao-como-comprar");
+    var texto = document.getElementById("texto-como-comprar");
+
+    if (!secao || !botao || !texto) {
+        return;
+    }
+
+    botao.addEventListener("click", function () {
+        var aberto = secao.classList.toggle("aberto");
+        texto.hidden = !aberto;
+        botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+    });
+})();
+</script>
+
+  
+<script src="depoimentos.js" defer></script>
+
+  <!-- CHAMADA DO ARQUIVO JAVASCRIPT EXTERNO -->
+<script src="marcas.js" defer></script>
+ 
+<script src="comprar-whatsapp.js" defer></script>
+  
+<script src="arabes.js" defer></script>
+
+<script src="masculinos.js" defer></script>
+
+<script src="femininos.js" defer></script>
+
+<script src="importados.js" defer></script>
+
+
+  
+</body>
+</html>

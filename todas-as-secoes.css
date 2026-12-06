@@ -1,0 +1,971 @@
+/* ==========================================
+   LÍRIO PERFUMARIA — CSS DAS 4 SEÇÕES
+   Árabes / Importados / Perfumes femininos / Perfumes masculinos
+   Cole este conteúdo no final do seu CSS principal
+   (ou use este arquivo como estilo.css e chame com <link>)
+========================================== */
+
+/* ================= SEÇÃO ÁRABES ================= */
+
+#secao-arabes,
+#secao-arabes * {
+    box-sizing: border-box;
+}
+
+#secao-arabes {
+    width: 100%;
+    padding: 35px 0 40px;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+
+/* TÍTULO */
+
+#secao-arabes .vitrine-titulo {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #101D3A;
+    text-align: left;
+    margin: 0 20px 25px;
+    letter-spacing: 0.5px;
+}
+
+#secao-arabes .vitrine-titulo::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #D6B879;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+
+/* CARROSSEL */
+
+#secao-arabes .produtos-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 20px 20px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+#secao-arabes .produtos-grid::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* CARTÃO */
+
+#secao-arabes .produto-card {
+    flex: 0 0 205px;
+    min-width: 205px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 0 15px;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-arabes .produto-card:hover {
+        transform: translateY(-4px);
+        border-color: #D6B879;
+        box-shadow: 0 7px 20px rgba(16, 29, 58, 0.10);
+    }
+}
+
+
+/* IMAGEM */
+
+#secao-arabes .produto-imagem {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    object-position: center;
+    background: #FAFAFA;
+    padding: 12px;
+}
+
+
+/* BOTÃO VER MAIS */
+
+#secao-arabes .produto-botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 12px auto 15px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-arabes .produto-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+
+/* MARCA */
+
+#secao-arabes .produto-marca {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: #94753F;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px 7px;
+}
+
+
+/* NOME */
+
+#secao-arabes .produto-nome {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #101D3A;
+    margin: 0 12px 10px;
+    min-height: 42px;
+}
+
+
+/* PARCELAMENTO */
+
+#secao-arabes .produto-parcelas {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0 12px 5px;
+}
+
+
+/* PREÇO */
+
+#secao-arabes .produto-preco {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #101D3A;
+    margin: 0 12px 5px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    #secao-arabes {
+        padding: 28px 0 32px;
+    }
+
+    #secao-arabes .vitrine-titulo {
+        font-size: 24px;
+        margin: 0 16px 20px;
+    }
+
+    #secao-arabes .produtos-grid {
+        gap: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #secao-arabes .produto-card {
+        flex: 0 0 175px;
+        min-width: 175px;
+    }
+
+    #secao-arabes .produto-imagem {
+        height: 180px;
+        padding: 10px;
+    }
+
+    #secao-arabes .produto-nome {
+        font-size: 14px;
+    }
+
+    #secao-arabes .produto-preco {
+        font-size: 19px;
+    }
+}
+
+
+/* TELAS MAIORES */
+
+@media (min-width: 900px) {
+
+    #secao-arabes .produto-card {
+        flex-basis: 225px;
+        min-width: 225px;
+    }
+
+    #secao-arabes .produto-imagem {
+        height: 225px;
+    }
+
+}
+
+/* ================= SEÇÃO IMPORTADOS ================= */
+
+#secao-importados,
+#secao-importados * {
+    box-sizing: border-box;
+}
+
+#secao-importados {
+    width: 100%;
+    padding: 35px 0 40px;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+
+/* TÍTULO */
+
+#secao-importados .vitrine-titulo {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #101D3A;
+    text-align: left;
+    margin: 0 20px 25px;
+    letter-spacing: 0.5px;
+}
+
+#secao-importados .vitrine-titulo::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #D6B879;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+
+/* CARROSSEL */
+
+#secao-importados .produtos-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 20px 20px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+#secao-importados .produtos-grid::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* CARTÃO */
+
+#secao-importados .produto-card {
+    flex: 0 0 205px;
+    min-width: 205px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 0 15px;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-importados .produto-card:hover {
+        transform: translateY(-4px);
+        border-color: #D6B879;
+        box-shadow: 0 7px 20px rgba(16, 29, 58, 0.10);
+    }
+}
+
+
+/* IMAGEM */
+
+#secao-importados .produto-imagem {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    object-position: center;
+    background: #FAFAFA;
+    padding: 12px;
+}
+
+
+/* BOTÃO VER MAIS */
+
+#secao-importados .produto-botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 12px auto 15px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-importados .produto-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+
+/* MARCA */
+
+#secao-importados .produto-marca {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: #94753F;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px 7px;
+}
+
+
+/* NOME */
+
+#secao-importados .produto-nome {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #101D3A;
+    margin: 0 12px 10px;
+    min-height: 42px;
+}
+
+
+/* PARCELAMENTO */
+
+#secao-importados .produto-parcelas {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0 12px 5px;
+}
+
+
+/* PREÇO */
+
+#secao-importados .produto-preco {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #101D3A;
+    margin: 0 12px 5px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    #secao-importados {
+        padding: 28px 0 32px;
+    }
+
+    #secao-importados .vitrine-titulo {
+        font-size: 24px;
+        margin: 0 16px 20px;
+    }
+
+    #secao-importados .produtos-grid {
+        gap: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #secao-importados .produto-card {
+        flex: 0 0 175px;
+        min-width: 175px;
+    }
+
+    #secao-importados .produto-imagem {
+        height: 180px;
+        padding: 10px;
+    }
+
+    #secao-importados .produto-nome {
+        font-size: 14px;
+    }
+
+    #secao-importados .produto-preco {
+        font-size: 19px;
+    }
+}
+
+
+/* TELAS MAIORES */
+
+@media (min-width: 900px) {
+
+    #secao-importados .produto-card {
+        flex-basis: 225px;
+        min-width: 225px;
+    }
+
+    #secao-importados .produto-imagem {
+        height: 225px;
+    }
+
+}
+
+/* ================= SEÇÃO PERFUMES FEMININOS ================= */
+
+#secao-femininos,
+#secao-femininos * {
+    box-sizing: border-box;
+}
+
+#secao-femininos {
+    width: 100%;
+    padding: 35px 0 40px;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+
+/* TÍTULO */
+
+#secao-femininos .vitrine-titulo {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #101D3A;
+    text-align: left;
+    margin: 0 20px 25px;
+    letter-spacing: 0.5px;
+}
+
+#secao-femininos .vitrine-titulo::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #D6B879;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+
+/* CARROSSEL */
+
+#secao-femininos .produtos-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 20px 20px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+#secao-femininos .produtos-grid::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* CARTÃO */
+
+#secao-femininos .produto-card {
+    flex: 0 0 205px;
+    min-width: 205px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 0 15px;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-femininos .produto-card:hover {
+        transform: translateY(-4px);
+        border-color: #D6B879;
+        box-shadow: 0 7px 20px rgba(16, 29, 58, 0.10);
+    }
+}
+
+
+/* IMAGEM */
+
+#secao-femininos .produto-imagem {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    object-position: center;
+    background: #FAFAFA;
+    padding: 12px;
+}
+
+
+/* BOTÃO VER MAIS */
+
+#secao-femininos .produto-botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 12px auto 15px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-femininos .produto-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+
+/* MARCA */
+
+#secao-femininos .produto-marca {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: #94753F;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px 7px;
+}
+
+
+/* NOME */
+
+#secao-femininos .produto-nome {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #101D3A;
+    margin: 0 12px 10px;
+    min-height: 42px;
+}
+
+
+/* PARCELAMENTO */
+
+#secao-femininos .produto-parcelas {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0 12px 5px;
+}
+
+
+/* PREÇO */
+
+#secao-femininos .produto-preco {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #101D3A;
+    margin: 0 12px 5px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    #secao-femininos {
+        padding: 28px 0 32px;
+    }
+
+    #secao-femininos .vitrine-titulo {
+        font-size: 24px;
+        margin: 0 16px 20px;
+    }
+
+    #secao-femininos .produtos-grid {
+        gap: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #secao-femininos .produto-card {
+        flex: 0 0 175px;
+        min-width: 175px;
+    }
+
+    #secao-femininos .produto-imagem {
+        height: 180px;
+        padding: 10px;
+    }
+
+    #secao-femininos .produto-nome {
+        font-size: 14px;
+    }
+
+    #secao-femininos .produto-preco {
+        font-size: 19px;
+    }
+}
+
+
+/* TELAS MAIORES */
+
+@media (min-width: 900px) {
+
+    #secao-femininos .produto-card {
+        flex-basis: 225px;
+        min-width: 225px;
+    }
+
+    #secao-femininos .produto-imagem {
+        height: 225px;
+    }
+
+}
+
+/* ================= SEÇÃO PERFUMES MASCULINOS ================= */
+
+#secao-masculinos,
+#secao-masculinos * {
+    box-sizing: border-box;
+}
+
+#secao-masculinos {
+    width: 100%;
+    padding: 35px 0 40px;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+
+/* TÍTULO */
+
+#secao-masculinos .vitrine-titulo {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #101D3A;
+    text-align: left;
+    margin: 0 20px 25px;
+    letter-spacing: 0.5px;
+}
+
+#secao-masculinos .vitrine-titulo::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #D6B879;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+
+/* CARROSSEL */
+
+#secao-masculinos .produtos-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 20px 20px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+#secao-masculinos .produtos-grid::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* CARTÃO */
+
+#secao-masculinos .produto-card {
+    flex: 0 0 205px;
+    min-width: 205px;
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 0 15px;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-masculinos .produto-card:hover {
+        transform: translateY(-4px);
+        border-color: #D6B879;
+        box-shadow: 0 7px 20px rgba(16, 29, 58, 0.10);
+    }
+}
+
+
+/* IMAGEM */
+
+#secao-masculinos .produto-imagem {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    object-position: center;
+    background: #FAFAFA;
+    padding: 12px;
+}
+
+
+/* BOTÃO VER MAIS */
+
+#secao-masculinos .produto-botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 12px auto 15px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    #secao-masculinos .produto-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+
+/* MARCA */
+
+#secao-masculinos .produto-marca {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: #94753F;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 12px 7px;
+}
+
+
+/* NOME */
+
+#secao-masculinos .produto-nome {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #101D3A;
+    margin: 0 12px 10px;
+    min-height: 42px;
+}
+
+
+/* PARCELAMENTO */
+
+#secao-masculinos .produto-parcelas {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0 12px 5px;
+}
+
+
+/* PREÇO */
+
+#secao-masculinos .produto-preco {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #101D3A;
+    margin: 0 12px 5px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    #secao-masculinos {
+        padding: 28px 0 32px;
+    }
+
+    #secao-masculinos .vitrine-titulo {
+        font-size: 24px;
+        margin: 0 16px 20px;
+    }
+
+    #secao-masculinos .produtos-grid {
+        gap: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #secao-masculinos .produto-card {
+        flex: 0 0 175px;
+        min-width: 175px;
+    }
+
+    #secao-masculinos .produto-imagem {
+        height: 180px;
+        padding: 10px;
+    }
+
+    #secao-masculinos .produto-nome {
+        font-size: 14px;
+    }
+
+    #secao-masculinos .produto-preco {
+        font-size: 19px;
+    }
+}
+
+
+/* TELAS MAIORES */
+
+@media (min-width: 900px) {
+
+    #secao-masculinos .produto-card {
+        flex-basis: 225px;
+        min-width: 225px;
+    }
+
+    #secao-masculinos .produto-imagem {
+        height: 225px;
+    }
+
+}
+
+/* ================= BOTÃO COMPRAR (WHATSAPP) ================= */
+/* Uma única regra, vale para TODAS as seções, inclusive as novas. */
+
+/* ==========================================
+   LÍRIO PERFUMARIA — BOTÃO COMPRAR (WHATSAPP)
+   Uma única regra, vale para TODAS as seções.
+   Não precisa copiar por seção: como o botão tem
+   a mesma classe em todo card, esta regra sozinha
+   já estiliza o botão em qualquer seção, inclusive
+   nas novas.
+========================================== */
+
+/* BOTÃO COMPRAR — mesmo tamanho do Ver mais (38px) */
+
+.produto-botao-comprar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 0 auto 15px;
+    background: #D6B879;
+    border: 1px solid #D6B879;
+    border-radius: 3px;
+    color: #101D3A;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    .produto-botao-comprar:hover {
+        background: #101D3A;
+        color: #D6B879;
+        border-color: #101D3A;
+    }
+}

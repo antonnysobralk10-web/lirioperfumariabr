@@ -1,0 +1,122 @@
+/* ==========================================
+   LÍRIO PERFUMARIA — COMO COMPRAR
+   Mesma identidade do site: azul-marinho #101D3A
+   e dourado #D6B879, fonte Arial.
+========================================== */
+
+.como-comprar {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Botão/título "Como Comprar" */
+.como-comprar-botao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 56px;
+    padding: 0 24px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+@media (hover: hover) {
+    .como-comprar-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+.como-comprar-seta {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+/* Quando aberto, a seta vira para cima */
+.como-comprar.aberto .como-comprar-seta {
+    transform: rotate(180deg);
+}
+
+/* Texto com os passos — escondido até clicar */
+.como-comprar-texto {
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #D6B879;
+    border-top: none;
+    border-radius: 0 0 3px 3px;
+    box-sizing: border-box;
+}
+
+.como-comprar-passos {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    counter-reset: passo;
+}
+
+.como-comprar-passos li {
+    counter-increment: passo;
+    margin: 0 0 16px;
+    padding-left: 44px;
+    position: relative;
+    color: #101D3A;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.como-comprar-passos li::before {
+    content: counter(passo);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: #D6B879;
+    border-radius: 50%;
+    color: #101D3A;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.como-comprar-passos li:last-child {
+    margin-bottom: 0;
+}
+
+.como-comprar-link {
+    color: #101D3A;
+    font-weight: 700;
+    word-break: break-all;
+}
+
+.como-comprar-chamada {
+    margin: 24px 0 12px;
+    text-align: center;
+    color: #101D3A;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.como-comprar-obs {
+    margin: 0;
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}

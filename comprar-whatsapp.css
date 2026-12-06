@@ -1,0 +1,37 @@
+/* ==========================================
+   LÍRIO PERFUMARIA — BOTÃO COMPRAR (WHATSAPP)
+   Uma única regra, vale para TODAS as seções.
+   Não precisa copiar por seção: como o botão tem
+   a mesma classe em todo card, esta regra sozinha
+   já estiliza o botão em qualquer seção, inclusive
+   nas novas.
+========================================== */
+
+/* BOTÃO COMPRAR — mesmo tamanho do Ver mais (38px) */
+
+.produto-botao-comprar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 24px);
+    min-height: 38px;
+    margin: 0 auto 15px;
+    background: #D6B879;
+    border: 1px solid #D6B879;
+    border-radius: 3px;
+    color: #101D3A;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+@media (hover: hover) {
+    .produto-botao-comprar:hover {
+        background: #101D3A;
+        color: #D6B879;
+        border-color: #101D3A;
+    }
+}
