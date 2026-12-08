@@ -1830,6 +1830,105 @@
     line-height: 1.5;
 }
 
+/* ==========================================
+   LÍRIO PERFUMARIA — CÓDIGO DE RASTREIO
+   Igual à seção "Como Comprar": azul-marinho
+   #101D3A e dourado #D6B879, fonte Arial.
+========================================== */
+
+.codigo-rastreio {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Botão/título "Código de Rastreio" */
+.codigo-rastreio-botao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 56px;
+    padding: 0 24px;
+    background: #101D3A;
+    border: 1px solid #101D3A;
+    border-radius: 3px;
+    color: #D6B879;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+@media (hover: hover) {
+    .codigo-rastreio-botao:hover {
+        background: #D6B879;
+        color: #101D3A;
+        border-color: #D6B879;
+    }
+}
+
+.codigo-rastreio-seta {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+/* Quando aberto, a seta vira para cima */
+.codigo-rastreio.aberto .codigo-rastreio-seta {
+    transform: rotate(180deg);
+}
+
+/* Texto com os passos — escondido até clicar */
+.codigo-rastreio-texto {
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #D6B879;
+    border-top: none;
+    border-radius: 0 0 3px 3px;
+    box-sizing: border-box;
+}
+
+/* Texto do Antoniony — sem passos numerados */
+.codigo-rastreio-paragrafo {
+    margin: 0 0 16px;
+    color: #101D3A;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.codigo-rastreio-rastrear {
+    margin: 0 0 16px;
+    text-align: center;
+}
+
+.codigo-rastreio-link {
+    color: #101D3A;
+    font-weight: 700;
+    word-break: break-all;
+}
+
+.codigo-rastreio-chamada {
+    margin: 24px 0 12px;
+    text-align: center;
+    color: #101D3A;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.codigo-rastreio-obs {
+    margin: 0;
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
       
 </style>
 </head>
@@ -2371,6 +2470,58 @@ animar();
 
     <p class="como-comprar-obs">
       Obs: qualquer dúvida é só chamar a equipe da Lírio pelo Zap ou pelo Instagram!
+    </p>
+  </div>
+
+</section>
+
+<!-- ==========================================
+     LÍRIO PERFUMARIA — CÓDIGO DE RASTREIO
+     Igualzinho à seção "Como Comprar": cole este
+     bloco no meio da página, logo abaixo do
+     "Como Comprar".
+
+     Chame o CSS no <head>:
+       <link rel="stylesheet" href="codigo-rastreio.css">
+     Chame o JS no final da página, com defer:
+       <script src="codigo-rastreio.js" defer></script>
+========================================== -->
+
+<section class="codigo-rastreio" id="secao-codigo-rastreio">
+
+  <button
+    type="button"
+    class="codigo-rastreio-botao"
+    id="botao-codigo-rastreio"
+    aria-expanded="false"
+    aria-controls="texto-codigo-rastreio"
+  >
+    <span>Código de Rastreio</span>
+    <span class="codigo-rastreio-seta" aria-hidden="true">▼</span>
+  </button>
+
+  <div
+    class="codigo-rastreio-texto"
+    id="texto-codigo-rastreio"
+    hidden
+  >
+    <p class="codigo-rastreio-paragrafo">
+      Ao finalizar a compra pelo WhatsApp com a equipe da Lírio ou até mesmo
+      com a própria Lírio, você receberá o código de rastreio pelo e-mail que
+      você informou ao preencher os seus dados para o envio, ou pelo seu
+      próprio WhatsApp, como preferir. Lembrando que o seu código de rastreio
+      só é disponibilizado depois que a nossa equipe efetuar a postagem do seu
+      pedido — o envio é feito conforme a sua preferência, por transportadora ou pelos Correios!
+    </p>
+
+    <p class="codigo-rastreio-rastrear">
+      <a href="https://rastreamento.correios.com.br/app/index.php" class="codigo-rastreio-link" target="_blank" rel="noopener">Rastrear meu pedido</a>
+    </p>
+
+    <p class="codigo-rastreio-chamada">Vamos às compras? 💕</p>
+
+    <p class="codigo-rastreio-obs">
+      Obs.: qualquer dúvida, entre em contato com a equipe da Lírio pelo WhatsApp ou pelo Instagram. Obrigado pela atenção.
     </p>
   </div>
 
@@ -3171,6 +3322,29 @@ document.addEventListener("DOMContentLoaded", () => {
 })();
 </script>
 
+<!--==========================================
+   LÍRIO PERFUMARIA — CÓDIGO DE RASTREIO
+   Clique no botão "Código de Rastreio" abre o
+   texto com a explicação; clique de novo fecha.
+   Não precisa mexer em nada aqui.
+========================================== -->
+<script>
+(function () {
+    var secao = document.getElementById("secao-codigo-rastreio");
+    var botao = document.getElementById("botao-codigo-rastreio");
+    var texto = document.getElementById("texto-codigo-rastreio");
+
+    if (!secao || !botao || !texto) {
+        return;
+    }
+
+    botao.addEventListener("click", function () {
+        var aberto = secao.classList.toggle("aberto");
+        texto.hidden = !aberto;
+        botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+    });
+})();
+</script>
   
 <script src="depoimentos.js" defer></script>
 
