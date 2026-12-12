@@ -117,9 +117,10 @@ function mostrarAvaliacoes() {
     <article class="depo-card">
       <div class="depo-cliente">
         <span class="depo-avatar" style="position:relative;display:inline-flex;width:82px;height:82px;">
+          <span class="depo-inicial" style="position:absolute;inset:0;display:flex;width:82px;height:82px;border:2px solid #D6B879;border-radius:50%;background:#172747;color:#D6B879;align-items:center;justify-content:center;font-size:34px;font-weight:700;">${inicial}</span>
           <img class="depo-foto" src="${a.foto}" alt="${a.nome}"
-            loading="lazy" onerror="this.onerror=null;this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <span class="depo-inicial" style="display:none;width:82px;height:82px;border:2px solid #D6B879;border-radius:50%;background:#172747;color:#D6B879;align-items:center;justify-content:center;font-size:34px;font-weight:700;">${inicial}</span>
+            style="position:relative;z-index:1;width:82px;height:82px;border-radius:50%;object-fit:cover;color:transparent;font-size:0;"
+            onerror="this.onerror=null;this.style.display='none';">
         </span>
         <div class="depo-identificacao">
           <h3>${a.nome}</h3>
@@ -154,16 +155,9 @@ indicadores.innerHTML = Array.from(
 
   atualizarCarrossel();
 
-  // O Postimages às vezes trava sem responder: a foto fica "pendente"
-  // para sempre e o onerror nunca dispara. Após 8s, qualquer foto
-  // que não carregou vira a inicial do nome.
-  setTimeout(() => {
-    track.querySelectorAll(".depo-foto").forEach((img) => {
-      if (!img.complete || img.naturalWidth === 0) {
-        img.dispatchEvent(new Event("error"));
-      }
-    });
-  }, 8000);
+  // A inicial fica atrás da foto: enquanto a foto carrega (ou se ela
+  // falhar), aparece a inicial; quando a foto chega, ela cobre a
+  // inicial sozinha. Sem prazo para "desistir" da foto.
 }
 
 
